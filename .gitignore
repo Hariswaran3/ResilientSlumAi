@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.env
+*.egg-info/
+.venv/
+venv/
+
+# Models & large files
+voice/voice/models/*.pt
+voice/voice/models/*.bin
+voice/voice/outputs/
+
+# Backend uploads & generated files
+backend/uploads/
+backend/*.pdf
+
+# Node
+node_modules/
+dist/
+dist-ssr/
+*.local
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/*
+!.vscode/extensions.json
+.idea/
+
+# Env files
+.env
+.env.*
+!.env.example
+
